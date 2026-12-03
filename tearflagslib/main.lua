@@ -848,7 +848,6 @@ end
 function TearFlagsLib.FireSplitLaserMonstroBurst(spawner, direction, player, rng, params)
 	local lasers = {}
 	params = params or {}
-    posOffset = posOffset or Vector(0, -20)
 
     for _, laserInfo in ipairs(TearFlagsLib.GetMonstroLaserBurstInfo(params.PositionOverride or spawner.Position, direction, params.NumLasers, rng)) do
         local laser = TearFlagsLib.FireSplitLaser(spawner, laserInfo.Dir, player, TearFlagsLib.FuzzyReplaceTable(params, {
